@@ -1,5 +1,4 @@
-
-Food Delivery Sales and Profitability Dashboard (Swiggy & Zomato)
+## Food Delivery Sales and Profitability Dashboard (Swiggy & Zomato)
 
 ## 📌 Project Description
 
